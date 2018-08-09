@@ -8,3 +8,7 @@
 * git diff //版本对比
 * git log //展示提交日志
 * git reset --hard 版本号前六位 //回归到指定版本
+* git branch //查看分支
+* git branch v2 //创建分支v2
+* git checkout <分支> //切换分支
+* git push -u origin <分支> //提交至远程仓库
